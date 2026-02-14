@@ -4,7 +4,7 @@
 
 # 📄 ページリンク
 [プログラマー規則 💻](https://github.com/DA-Yoshi-KYO/BaseProject/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%BC%E8%A6%8F%E5%89%87)  
-[デザイナーに向けたGit取り扱い講座]()
+[デザイナーに向けたGit取り扱い講座]()  
 [リンク部屋 🔗](https://github.com/DA-Yoshi-KYO/BaseProject/wiki/%E3%83%AA%E3%83%B3%E3%82%AF%E9%83%A8%E5%B1%8B)  
 
 # 🎮  メンバー
