@@ -42,7 +42,7 @@
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/b8a81b8d-b97e-45a6-b663-e79f48d1361a"/>  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/5fa08a42-c253-4fa9-8089-6b4847edf22e"/>  
   
-GitHubDesktopSetup-x64.exeを叩いてGitHubのアカウントでログインしたら、以下の手順を踏みこのプロジェクトと連携させましょう。
+GitHubDesktopSetup-x64.exeを叩いてGitHubのアカウントでログインしたら、以下の手順を踏みこのプロジェクトと連携させましょう。  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/0bb6cad0-7293-4d42-a5e2-42dcaf9795f1"/>  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/66076761-5cd7-4608-9426-379d552da4da"/>  
 ※Chooseからプロジェクトを保存するローカルパスを指定しましょう(Cドライブ直下がおすすめ)
