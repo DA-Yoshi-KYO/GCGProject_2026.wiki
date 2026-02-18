@@ -35,9 +35,8 @@
 **ある程度の学習コストを払い、チーム全体の透明度上昇と連携強化に貢献する事が出来るツール**  
 ...という認識でいてくれるとありがたいです。
 
-# 📝 使い方
-## 事前準備
-### GitHubDesktopの準備
+# 👜 事前準備
+## GitHubDesktopの準備
 [リンク](https://github.com/apps/desktop?locale=ja)からGitHubDesktopをダウンロードします。  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/b8a81b8d-b97e-45a6-b663-e79f48d1361a"/>  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/5fa08a42-c253-4fa9-8089-6b4847edf22e"/>  
@@ -46,13 +45,36 @@ GitHubDesktopSetup-x64.exeを叩いてGitHubのアカウントでログインし
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/0bb6cad0-7293-4d42-a5e2-42dcaf9795f1"/>  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/66076761-5cd7-4608-9426-379d552da4da"/>  
 ※Chooseからプロジェクトを保存するローカルパスを指定しましょう(Cドライブ直下がおすすめ)  
+
+以下のような画面になればOKです。  
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/405599a3-0124-43cf-b8f8-0f8974e1ad80" />
+
 [GitHub Desktopの使い方](https://qiita.com/yasu_qita/items/3a24322f0ebdd443ba7e)の「GitHub Desktopのインストール手順」を参考
 
-### Unityの準備
+## Unityの準備
 [リンク](https://unity.com/ja/download)からUnityHubをダウンロードします。  
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/83c5da0a-9982-473e-b036-940029ac3181" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/83c5da0a-9982-473e-b036-940029ac3181" />  
 
+UnityHubSetup-x64.exeを叩き、インストール先の指定やインストールが終了したらUnityHubを起動しましょう。  
+まだこのままではUnity本体が入っていないので、今回の制作で使用するバージョンである **【2022.3.62f3】** をインストールします。  
+モジュールはなにも必要ないので、そのままインストールしましょう。  
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/ee4e4750-6d1d-484d-ac7e-05231c0c8fa4" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/b277f337-ddc6-4ff6-9634-6de893047f85" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/5ee3cf0e-d6c8-4121-af3e-713d96c83167" />  
 
+インストールが終わったら、実際にプロジェクトを追加します。  
+`追加->ディスクから加える`を選択し、先ほどGitHubDesktopからローカルパスに保存したプロジェクトを開きます。  
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/090150bc-f9b3-48f9-a5b3-1ae883d147bd" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/2830a8b9-0895-42c5-9658-53fc5bf9fd97" />  
+↑これらのファイルがあるフォルダを開く！  
+
+以下のようにGCGのプロジェクトがあればOKです。  
+※念のため開いてみるのも良い  
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/6a03790f-529e-43c3-b3b7-6bee582170cd" />
+
+[Unity Hub 日本語版ダウンロード＆インストール方法・初心者向けガイド](https://webspot.info/unity-hub-japanese-download/)を参考
+
+# 📝 使い方
 ## 素材のアップロード
 
 ## コミット＆プッシュ
