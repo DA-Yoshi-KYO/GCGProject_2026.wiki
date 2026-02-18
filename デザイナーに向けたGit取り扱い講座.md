@@ -1,11 +1,5 @@
 # 📋 概要
 このページは、主にデザイナーに向けた「Gitを採用するにあたっての説明」や「Gitの使い方」を記述しています。
-| 一覧 |
-|:---|
-[・そもそもGitとは？](https://github.com/DA-Yoshi-KYO/GCGProject_2026/wiki/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%E3%81%AB%E5%90%91%E3%81%91%E3%81%9FGit%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AC%9B%E5%BA%A7#-%E3%81%9D%E3%82%82%E3%81%9D%E3%82%82git%E3%81%A8%E3%81%AF)
-[・実際どんなメリット・デメリットがある？](https://github.com/DA-Yoshi-KYO/GCGProject_2026/wiki/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%E3%81%AB%E5%90%91%E3%81%91%E3%81%9FGit%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AC%9B%E5%BA%A7#-%E5%AE%9F%E9%9A%9B%E3%81%A9%E3%82%93%E3%81%AA%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%81%8C%E3%81%82%E3%82%8B)
-[・事前準備](https://github.com/DA-Yoshi-KYO/GCGProject_2026/wiki/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%E3%81%AB%E5%90%91%E3%81%91%E3%81%9FGit%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AC%9B%E5%BA%A7#-%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99)
-[・使い方](https://github.com/DA-Yoshi-KYO/GCGProject_2026/wiki/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%E3%81%AB%E5%90%91%E3%81%91%E3%81%9FGit%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AC%9B%E5%BA%A7#-%E4%BD%BF%E3%81%84%E6%96%B9)
 
 # 💻 そもそもGitとは？
 「何が出来るか」という意味ではGoogleDriveやOneDriveのような **「クラウド」** としての役割を担っています。  
