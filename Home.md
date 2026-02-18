@@ -1,12 +1,6 @@
 # 📋 概要
 このWikiはGCG2026に向けたゲーム制作についてまとめています。
 
-
-# 📄 ページリンク
-[プログラマー規則 💻](https://github.com/DA-Yoshi-KYO/BaseProject/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9E%E3%83%BC%E8%A6%8F%E5%89%87)  
-[デザイナーに向けたGit取り扱い講座 🎨](https://github.com/DA-Yoshi-KYO/GCGProject_2026/wiki/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%E3%81%AB%E5%90%91%E3%81%91%E3%81%9FGit%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AC%9B%E5%BA%A7)  
-[リンク部屋 🔗](https://github.com/DA-Yoshi-KYO/BaseProject/wiki/%E3%83%AA%E3%83%B3%E3%82%AF%E9%83%A8%E5%B1%8B)  
-
 # 🎮  メンバー
 
 🧠**プランナー**  
