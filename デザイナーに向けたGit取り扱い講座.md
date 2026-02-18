@@ -45,7 +45,13 @@
 GitHubDesktopSetup-x64.exeを叩いてGitHubのアカウントでログインしたら、以下の手順を踏みこのプロジェクトと連携させましょう。  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/0bb6cad0-7293-4d42-a5e2-42dcaf9795f1"/>  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/66076761-5cd7-4608-9426-379d552da4da"/>  
-※Chooseからプロジェクトを保存するローカルパスを指定しましょう(Cドライブ直下がおすすめ)
+※Chooseからプロジェクトを保存するローカルパスを指定しましょう(Cドライブ直下がおすすめ)  
+[GitHub Desktopの使い方](https://qiita.com/yasu_qita/items/3a24322f0ebdd443ba7e)の「GitHub Desktopのインストール手順」を参考
+
+### Unityの準備
+[リンク](https://unity.com/ja/download)からUnityHubをダウンロードします。  
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/83c5da0a-9982-473e-b036-940029ac3181" />
+
 
 ## 素材のアップロード
 
