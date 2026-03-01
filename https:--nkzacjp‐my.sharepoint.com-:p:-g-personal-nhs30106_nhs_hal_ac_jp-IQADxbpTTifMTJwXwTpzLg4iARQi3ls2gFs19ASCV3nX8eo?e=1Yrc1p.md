@@ -1,1 +1,0 @@
-https://nkzacjp-my.sharepoint.com/:p:/g/personal/nhs30106_nhs_hal_ac_jp/IQADxbpTTifMTJwXwTpzLg4iARQi3ls2gFs19ASCV3nX8eo?e=1Yrc1p
