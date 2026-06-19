@@ -132,7 +132,7 @@ __pycache__/
 *.pyc`
 ```
 このフォルダをクローン時に指定したローカルフォルダに保存します。  
-するとGitHubDesktopに追加が反映されるのでCommitとPushを行います。CommitとPushについては(#データの作成)で詳しく解説しています。  
+するとGitHubDesktopに追加が反映されるのでCommitとPushを行います。CommitとPushについては[データの作成](#データの作成)で詳しく解説しています。  
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/fa7234f0-1f44-4d1b-85da-4f95552dc863" />
 
 ### データの作成  
