@@ -8,6 +8,7 @@
 | [リポジトリに招待する(作成者向け)](#リポジトリに招待する) |
 | [リポジトリの招待を受ける(利用者向け)](#リポジトリの招待を受ける) |
 | [リポジトリをクローンする(利用者向け)](#リポジトリをクローンする) |
+| [作業する](#作業する) |
 
 ## リポジトリを作成する
 GitHubDesktopを開き、FileからNew repositoryを選択します。
@@ -42,3 +43,14 @@ GitHubDesktopを開き、FileからClone repositoryを選択します。
 リポジトリ作成時にすでにある開発環境を指定していた場合、ローカルフォルダ内に該当のデータがあるので確認してみてください。  
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/bec9584f-d528-4770-b330-e5f64d6153c4" />  
 
+## 作業する
+手元にMayaが無いのでBlenderで試します...  
+### データの作成  
+クローン時に指定したローカルフォルダに保存します。今回は作成時のデータを保存するDevelopフォルダというものを作成し、そこに保存してみます。  
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/0b2e7319-f5c5-4c96-907d-e3bc437111e3" />  
+すると、GitHubDesktop上に追加項目として「Develop\Untitled.blend」というファイルが追加されているのが確認できます。  
+コミットメッセージを書いてCommitボタンを押すとローカル上のリポジトリに変更が反映されます。  
+**この段階ではリモート上にアップロードされていないので、相手は変更を見ることが出来ません**  
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/82c7e73f-da0c-4310-b92a-4699fdf81475" />  
+Commit後、画面上部のPushボタンを押すことでリモート上にデータがアップロードされます。  
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/2d26f352-8e32-45fa-8e08-4f0ed8d7ab73" />
