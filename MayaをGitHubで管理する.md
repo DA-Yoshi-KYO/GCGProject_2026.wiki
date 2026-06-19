@@ -136,14 +136,15 @@ __pycache__/
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/fa7234f0-1f44-4d1b-85da-4f95552dc863" />
 
 ### データの作成  
-クローン時に指定したローカルフォルダに保存します。今回は作成時のデータを保存するDevelopフォルダというものを作成し、そこに保存してみます。  
+Maya等で作成したSceneのファイルをクローン時に指定したローカルフォルダに保存します。  
+今回は作成時のデータを保存するDevelopフォルダというものを作成し、そこに保存してみます。  
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/0b2e7319-f5c5-4c96-907d-e3bc437111e3" />  
 すると、GitHubDesktop上に追加項目として「Develop\Untitled.blend」というファイルが追加されているのが確認できます。  
 コミットメッセージを書いてCommitボタンを押すとローカル上のリポジトリに変更が反映されます。この時の緑のマークはファイルの追加を表します。  
 **この段階ではリモート上にアップロードされていないので、相手は変更を見ることが出来ません**  
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/82c7e73f-da0c-4310-b92a-4699fdf81475" />  
 Commit後、画面上部のPushボタンを押すことでリモート上にデータがアップロードされます。  
-<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/2d26f352-8e32-45fa-8e08-4f0ed8d7ab73" />
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/2d26f352-8e32-45fa-8e08-4f0ed8d7ab73" />  
 
 ### データの変更
 とりあえずPositionを移動させてScaleを適当に弄ります  
@@ -165,6 +166,10 @@ Commit後、画面上部のPushボタンを押すことでリモート上にデ�
 例えばAさんがCharA.mbのポジションを変更、BさんがCharA.mbの骨付けを同時に行った時、同じファイル内の変更が2つ来る為Gitがどちらの変更を優先すればよいか分からなくなります。  
 するとPush時にエラーが出るので、基本的には後にPushした方の作業を取り消さなければなりません。(ブランチを切ることでどちらを優先するか選ぶ、または両方いい感じに適用することも出来ますが、作業が増える & Mayaのデータはバイナリデータなので基本的に後者が出来ないのでここでは割愛します。[気になる場合](https://zenn.dev/shunsuke_stack/articles/git-conflict-basics-for-beginners))  
 違うファイルならばどれだけ触っても問題ないので、作業環境(操作するScene)は必ず分けましょう。  
+
+* **フォルダの追加がGitHubDesktopに変更として追加されない？**  
+フォルダはGitの追跡対象外です。中にデータ(txtでもmbでもfbxでも)が追加されることで初めて追跡されます。  
+[データの作成](#データの作成)でも緑マークの傍をよく見ると、フォルダは変更内容に無いですがデータのパスは追跡されています。  
 
 * **Discordを使った進捗確認について**  
 Discordのチャンネル編集にあるウェブフックを使うことで、PushしたことをDiscordに通知する事が出来ます。  
