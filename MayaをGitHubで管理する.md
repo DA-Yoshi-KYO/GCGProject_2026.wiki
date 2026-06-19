@@ -37,4 +37,7 @@ Add peopleをクリックし、招待したい相手のGithubユーザー名を�
 
 ## リポジトリをクローンする
 GitHubDesktopを開き、FileからClone repositoryを選択します。
-<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/a8b4476b-6438-4765-a62d-be2eb7e0ad88" />
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/a8b4476b-6438-4765-a62d-be2eb7e0ad88" />  
+クローンできるリポジトリの一覧が出るので、保存するローカルパスを選択してCloneを選びます。  
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/bec9584f-d528-4770-b330-e5f64d6153c4" />  
+
