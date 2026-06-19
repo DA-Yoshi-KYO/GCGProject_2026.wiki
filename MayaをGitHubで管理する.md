@@ -13,7 +13,7 @@
 GitHubDesktopを開き、FileからNew repositoryを選択します。
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/8605485d-ad86-4dc4-85d5-dad7cb10512f" />  
 リポジトリの名前、作業環境のローカルパスを決めます。ここで決めたローカルパス以降のフォルダの変更が追跡されるようになります。  
-画像の場合、C:\ModelCreate\以降の階層が全て追跡されるようになります。
+画像の場合、C:\ModelCreate\以降の階層が全て追跡されるようになります。すでにある開発環境(ローカルフォルダ)を指定することも出来ます。  
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/397306b6-8065-44ca-9b2d-adfef947dd4e" />   
 作成後、publish repositoryを選択することでリポジトリがリモート上に作成されます。 
 リモート上の名前等の設定はデフォルトのままで結構です。
@@ -39,5 +39,6 @@ Add peopleをクリックし、招待したい相手のGithubユーザー名を�
 GitHubDesktopを開き、FileからClone repositoryを選択します。
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/a8b4476b-6438-4765-a62d-be2eb7e0ad88" />  
 クローンできるリポジトリの一覧が出るので、保存するローカルパスを選択してCloneを選びます。  
+リポジトリ作成時にすでにある開発環境を指定していた場合、ローカルフォルダ内に該当のデータがあるので確認してみてください。  
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/bec9584f-d528-4770-b330-e5f64d6153c4" />  
 
