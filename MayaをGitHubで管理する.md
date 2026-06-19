@@ -7,6 +7,7 @@
 | [リポジトリを作成する](#リポジトリを作成する) |
 
 ## リポジトリを作成する
-GitHubDesktopを開き、fileからNew Repo
+GitHubDesktopを開き、fileからNew Repositoryを選択  
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/8605485d-ad86-4dc4-85d5-dad7cb10512f" />  
 
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/397306b6-8065-44ca-9b2d-adfef947dd4e" />
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/397306b6-8065-44ca-9b2d-adfef947dd4e" />
