@@ -65,9 +65,21 @@ Commit後、画面上部のPushボタンを押すことでリモート上にデ�
 ### データの受け取り
 画面上部のFetchボタンを押すことで、リモート上に追加や変更が無いかを確認する事が出来ます。
 後述しますが基本的最新データで作業を行うことになるので、**必ずFetchを行い最新データであることを確認してから作業してください。**
-<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/ddcd27ba-e24c-4d46-af8d-862ce163fb94" />  
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/ddcd27ba-e24c-4d46-af8d-862ce163fb94" />  
 もし変更があった場合はFetchボタンがPullボタンに変わります。しっかりと押して変更を受け取りましょう。  
 変更の履歴はHistoryから見ることが出来ます。  
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/bff5880c-6921-4a5c-b164-5b83903ae9d1" />
 
+### 諸注意・おまけ
+* **同じファイルを同時に弄る事はやめましょう**  
+例えばAさんがCharA.mbのポジションを変更、BさんがCharA.mbの骨付けを同時に行った時、同じファイル内の変更が2つ来る為Gitがどちらの変更を優先すればよいか分からなくなります。  
+するとPush時にエラーが出るので、基本的には後にPushした方の作業を取り消さなければなりません。(ブランチを切ることでどちらを優先するか選ぶ、または両方いい感じに適用することも出来ますが、作業が増える & Mayaのデータはバイナリデータなので基本的に後者が出来ないのでここでは割愛します。[気になる場合](https://zenn.dev/shunsuke_stack/articles/git-conflict-basics-for-beginners))  
+違うファイルならばどれだけ触っても問題ないので、作業環境(操作するScene)は必ず分けましょう。  
+
+
+* **Discordを使った進捗確認について**  
+Discordのチャンネル編集にあるウェブフックを使うことで、PushしたことをDiscordに通知する事が出来ます。  
++αのような要素なのでここでは[参考サイト](https://qiita.com/NaritaShosei/items/1be61bd0bf31caada692)を載せるだけに留めますが、便利なのでぜひやってみてください。  
+(こういうやつ)  
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/9cbff557-ed1f-435d-8652-70a72348b0c0" />
 
