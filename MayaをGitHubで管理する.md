@@ -49,8 +49,18 @@ GitHubDesktopを開き、FileからClone repositoryを選択します。
 クローン時に指定したローカルフォルダに保存します。今回は作成時のデータを保存するDevelopフォルダというものを作成し、そこに保存してみます。  
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/0b2e7319-f5c5-4c96-907d-e3bc437111e3" />  
 すると、GitHubDesktop上に追加項目として「Develop\Untitled.blend」というファイルが追加されているのが確認できます。  
-コミットメッセージを書いてCommitボタンを押すとローカル上のリポジトリに変更が反映されます。  
+コミットメッセージを書いてCommitボタンを押すとローカル上のリポジトリに変更が反映されます。この時の緑のマークはファイルの追加を表します。  
 **この段階ではリモート上にアップロードされていないので、相手は変更を見ることが出来ません**  
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/82c7e73f-da0c-4310-b92a-4699fdf81475" />  
 Commit後、画面上部のPushボタンを押すことでリモート上にデータがアップロードされます。  
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/2d26f352-8e32-45fa-8e08-4f0ed8d7ab73" />
+
+### データの変更
+とりあえずPositionを移動させてScaleを適当に弄ります  
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/fe1ea68c-0dbc-4e8e-8f16-d0eae627b848" />  
+すると、追加時は緑のマークでしたが今回はオレンジのマークになっているはずです。  
+これが変更を表すマークとなっているので、先ほどと同じようにCommit→Pushを行います。
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/3a6644f4-c02b-405d-845e-3131e2fcbf10" />
+
+
+
