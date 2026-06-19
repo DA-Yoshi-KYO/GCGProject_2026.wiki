@@ -62,5 +62,12 @@ Commit後、画面上部のPushボタンを押すことでリモート上にデ�
 これが変更を表すマークとなっているので、先ほどと同じようにCommit→Pushを行います。
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/3a6644f4-c02b-405d-845e-3131e2fcbf10" />
 
+### データの受け取り
+画面上部のFetchボタンを押すことで、リモート上に追加や変更が無いかを確認する事が出来ます。
+後述しますが基本的最新データで作業を行うことになるので、**必ずFetchを行い最新データであることを確認してから作業してください。**
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/ddcd27ba-e24c-4d46-af8d-862ce163fb94" />  
+もし変更があった場合はFetchボタンがPullボタンに変わります。しっかりと押して変更を受け取りましょう。  
+変更の履歴はHistoryから見ることが出来ます。  
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/bff5880c-6921-4a5c-b164-5b83903ae9d1" />
 
 
