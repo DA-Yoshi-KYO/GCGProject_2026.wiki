@@ -7,7 +7,13 @@
 | [リポジトリを作成する](#リポジトリを作成する) |
 
 ## リポジトリを作成する
-GitHubDesktopを開き、fileからNew Repositoryを選択  
+GitHubDesktopを開き、fileからNew repositoryを選択します。
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/8605485d-ad86-4dc4-85d5-dad7cb10512f" />  
+リポジトリの名前、作業環境のローカルパスを決めます。ここで決めたローカルパス以降のフォルダの変更が追跡されるようになります。  
+画像の場合、C:\ModelCreate\以降の階層が全て追跡されるようになります。
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/397306b6-8065-44ca-9b2d-adfef947dd4e" />   
+作成後、publish repositoryを選択することでリポジトリがリモート上に作成されます。 
+リモート上の名前等の設定はデフォルトのままで結構です。
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/c247e639-1162-4224-ad68-fe1e6291e3d1" />  
+<img width="900" height="450" alt="スクリーンショット 2026-06-19 135415" src="https://github.com/user-attachments/assets/c70bfc80-b5e9-47e0-920e-a44333183851" />
 
-<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/397306b6-8065-44ca-9b2d-adfef947dd4e" />
