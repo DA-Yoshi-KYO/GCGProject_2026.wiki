@@ -7,7 +7,7 @@
 | [リポジトリを作成する](#リポジトリを作成する) |
 
 ## リポジトリを作成する
-GitHubDesktopを開き、fileからNew repositoryを選択します。
+GitHubDesktopを開き、FileからNew repositoryを選択します。
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/8605485d-ad86-4dc4-85d5-dad7cb10512f" />  
 リポジトリの名前、作業環境のローカルパスを決めます。ここで決めたローカルパス以降のフォルダの変更が追跡されるようになります。  
 画像の場合、C:\ModelCreate\以降の階層が全て追跡されるようになります。
