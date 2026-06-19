@@ -4,7 +4,8 @@
 # ➡️ 手順
 | 目次 |
 | :--- |
-| [リポジトリを作成する](#リポジトリを作成する) |
+| [リポジトリを作成する(作成者向け)](#リポジトリを作成する) |
+| [リポジトリをクローンする(利用者向け)](#リポジトリをクローンする) |
 
 ## リポジトリを作成する
 GitHubDesktopを開き、FileからNew repositoryを選択します。
@@ -17,3 +18,4 @@ GitHubDesktopを開き、FileからNew repositoryを選択します。
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/c247e639-1162-4224-ad68-fe1e6291e3d1" />  
 <img width="900" height="450" alt="スクリーンショット 2026-06-19 135415" src="https://github.com/user-attachments/assets/c70bfc80-b5e9-47e0-920e-a44333183851" />
 
+## リポジトリをクローンする(利用者向け)
