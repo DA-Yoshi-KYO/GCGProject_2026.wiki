@@ -158,6 +158,7 @@ Commit後、画面上部のPushボタンを押すことでリモート上にデ�
 後述しますが基本的最新データで作業を行うことになるので、**必ずFetchを行い最新データであることを確認してから作業してください。**
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/ddcd27ba-e24c-4d46-af8d-862ce163fb94" />  
 もし変更があった場合はFetchボタンがPullボタンに変わります。しっかりと押して変更を受け取りましょう。  
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/a7b6f624-b94b-403a-973f-5bd726ec9c81" />　　
 変更の履歴はHistoryから見ることが出来ます。  
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/bff5880c-6921-4a5c-b164-5b83903ae9d1" />
 
