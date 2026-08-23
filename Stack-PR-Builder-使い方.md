@@ -17,6 +17,26 @@
    ```bash
    gh auth login
    ```
+   対話形式で質問されるので、以下の通り選択してください(矢印キー+Enterで選択):
+
+   | 質問 | 選ぶ内容 |
+   |---|---|
+   | Where do you use GitHub? | `GitHub.com` |
+   | What is your preferred protocol for Git operations on this host? | `HTTPS` |
+   | Authenticate Git with your GitHub credentials? | `Yes` |
+   | How would you like to authenticate GitHub CLI? | `Login with a web browser` |
+
+   最後にワンタイムコードが表示されます:
+   ```
+   ! First copy your one-time code: XXXX-XXXX
+   Press Enter to open https://github.com/login/device in your browser...
+   ```
+   1. このコードを**コピー**しておく(そのまま次の操作でブラウザが開くと消えてしまうため、忘れずに)
+   2. `Enter` キーを押すとブラウザで https://github.com/login/device が開く
+   3. 開いたページの「Authorize your device」画面で、先ほどコピーしたコードを入力
+   4. 「Continue」→「Authorize <組織/ユーザー名>」(緑のボタン)をクリック
+   5. ターミナルに戻り、ログイン成功のメッセージが出ていればOK
+
 4. **`gh-stack` 拡張**をインストール
    ```bash
    gh extension install github/gh-stack
