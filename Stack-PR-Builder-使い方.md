@@ -1,12 +1,9 @@
-@ -0,0 +1,114 @@
-# Stack PR Builder 使い方
+# 概要
 
 1つの大きなブランチ(PR)のコミットを、GUI操作だけで [GitHub Stacked PR](https://github.blog/changelog/2026-07-30-stacked-pull-requests-are-now-in-public-preview/) に分割するための社内ツールです。ターミナル操作はほぼ不要で、ボタンを順に押していくだけで使えます。
 
 - 実行ファイル: `Tools/StackPrBuilder/exe/StackPrBuilder.exe`
 - ソースコード: `Tools/StackPrBuilder/develop/`
-
-## これは何のためのツール？
 
 1つのPRに複数の機能のコミットが混ざっていて大きくなってしまった時、レビューしやすいように develop ← PR1 ← PR2 ← PR3 … という**連鎖したPR(Stacked PR)**に自動で分割します。手動でやると「ブランチを切る→push→PRのbaseを1つずつ設定」という作業が必要ですが、このツールはそれを自動化します。
 
